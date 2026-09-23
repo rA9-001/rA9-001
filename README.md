@@ -31,10 +31,16 @@
 
 ### Featured projects
 
-- **[Aletheia](https://github.com/rA9-001/Aletheia)** — Local, offline browser privacy auditor: surfaces which sites keep you logged in, which hold saved passwords, and how much each profile caches, then helps you clean it up. *(Rust · Tauri)*
-- **[Lar](https://github.com/rA9-001/Lar)** — All-in-one Linux system utility for cleanup, disk usage, package management, startup control, hardening, and performance tuning. *(Rust · Tauri · Svelte)*
+Named after myths and legends, and built the same way: small, local, and honest about what
+they do.
+
+- **[Argus](https://github.com/rA9-001/Argus)** — A fast, lightweight screenshot tool for Windows. One 312 KB executable, no installer, no runtime. *(C++ · Win32)*
+- **[Iris](https://github.com/rA9-001/Iris)** — A fast, lightweight video player for Windows. Opens in 0.7s, plays anything via libvlc, no media library. *(C# · .NET)*
+- **[Nostos](https://github.com/rA9-001/Nostos)** — A Windows gaming optimizer that records every change before it makes it, and can put all of it back. *(C# · .NET · Avalonia)*
+- **[Aletheia](https://github.com/rA9-001/Aletheia)** — A local browser privacy auditor for Linux and Windows. Finds logged-in sites, saved passwords and cache, then cleans them up. No network. *(Rust · Tauri)*
+- **[Lar](https://github.com/rA9-001/Lar)** — An all-in-one Linux system utility. Cleanup, disk usage, packages, services, hardening and tuning in one offline desktop app. *(Rust · Tauri · Svelte)*
 
 ### Tech
 
-**Languages** — Rust · Python · JavaScript · Bash<br/>
-**Frameworks &amp; tooling** — Tauri · Svelte · GitHub Actions · Linux · Git
+**Languages** — Rust · C# · C++ · JavaScript · Python · Bash<br/>
+**Frameworks &amp; tooling** — Tauri · Svelte · .NET · Win32 · GitHub Actions · Linux · Git
