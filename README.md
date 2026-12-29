@@ -34,14 +34,16 @@
 Named after myths and legends, and built the same way: small, local, and honest about what
 they do.
 
-- **[Argus](https://github.com/rA9-001/Argus)** — A fast, lightweight screenshot tool for Windows. One 312 KB executable, no installer, no runtime. *(C++ · Win32)*
+- **[Argus](https://github.com/rA9-001/Argus)** — A fast, lightweight screenshot tool for Windows. One 144 KB executable, no installer, no runtime. *(Rust · Win32)*
 - **[Iris](https://github.com/rA9-001/Iris)** — A fast, lightweight video player for Windows. Opens in under 0.1s, plays anything via libvlc, no media library. *(Rust · Win32)*
-- **[Nostos](https://github.com/rA9-001/Nostos)** — A Windows gaming optimizer that records every change before it makes it, and can put all of it back. *(C# · .NET · Avalonia)*
+- **[Nostos](https://github.com/rA9-001/Nostos)** — A Windows utility that tunes, cleans and watches your PC, explains what went wrong, and can undo every change it makes. *(Rust · Win32)*
 - **[Aletheia](https://github.com/rA9-001/Aletheia)** — A local browser privacy auditor for Linux and Windows. Finds logged-in sites, saved passwords and cache, then cleans them up. No network. *(Rust · Tauri)*
 - **[Lar](https://github.com/rA9-001/Lar)** — An all-in-one Linux system utility. Cleanup, disk usage, packages, services, hardening and tuning in one offline desktop app. *(Rust · Tauri · Svelte)*
 - **[Hestia](https://github.com/rA9-001/Hestia)** — Live CPU, GPU and RAM load and temperatures in one tiny native window, for Windows and Linux. *(Rust · Win32 · X11)*
 - **[Atropos](https://github.com/rA9-001/Atropos)** — Ends programs that stopped responding, and opens even when the PC is at its limit. For Windows and Linux. *(Rust · Win32 · X11)*
 - **[Skidbladnir](https://github.com/rA9-001/Skidbladnir)** — Packs ZIPs and unpacks most archives from the Windows right-click menu. One 34 KB executable, no runtime. *(Rust · Win32)*
+- **[Ariadne](https://github.com/rA9-001/Ariadne)** — A fast, lightweight file explorer for Windows that opens instantly. One small executable, no installer, no runtime. *(Rust · Win32)*
+- **[Lynceus](https://github.com/rA9-001/Lynceus)** — A fast, lightweight image viewer for Windows that opens practically everything. One executable, no installer, no runtime. *(Rust · Win32)*
 
 ### Tech
 
